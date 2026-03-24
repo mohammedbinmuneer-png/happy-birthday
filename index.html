@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday!</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Itim&family=Pacifico&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="particles"></div>
+
+    <!-- Screen 1: The Landing -->
+    <section id="screen-1" class="screen active">
+        <div class="card">
+            <h1>Happy Birthday Ashiqa!</h1>
+            <!-- Kawaii Bandage SVG -->
+            <svg class="bandage" viewBox="0 0 100 100" width="80" height="80">
+                <rect x="10" y="35" width="80" height="30" rx="15" fill="#f4d0c4"/>
+                <rect x="35" y="30" width="30" height="40" rx="5" fill="#eabfb2"/>
+                <!-- Bandage dots -->
+                <circle cx="43" cy="40" r="2" fill="#d9a899"/>
+                <circle cx="50" cy="40" r="2" fill="#d9a899"/>
+                <circle cx="57" cy="40" r="2" fill="#d9a899"/>
+                <circle cx="43" cy="50" r="2" fill="#d9a899"/>
+                <circle cx="50" cy="50" r="2" fill="#d9a899"/>
+                <circle cx="57" cy="50" r="2" fill="#d9a899"/>
+                <circle cx="43" cy="60" r="2" fill="#d9a899"/>
+                <circle cx="50" cy="60" r="2" fill="#d9a899"/>
+                <circle cx="57" cy="60" r="2" fill="#d9a899"/>
+                <!-- Kawaii face -->
+                <path d="M 20 45 Q 23 48 26 45" stroke="#8a5a44" stroke-width="2" fill="none" stroke-linecap="round"/>
+                <path d="M 74 45 Q 77 48 80 45" stroke="#8a5a44" stroke-width="2" fill="none" stroke-linecap="round"/>
+                <circle cx="21" cy="51" r="2.5" fill="#FFC0CB"/>
+                <circle cx="79" cy="51" r="2.5" fill="#FFC0CB"/>
+                <path d="M 23 52 Q 24.5 54 26 52" stroke="#8a5a44" stroke-width="1.5" fill="none"/>
+                <path d="M 74 52 Q 75.5 54 77 52" stroke="#8a5a44" stroke-width="1.5" fill="none"/>
+            </svg>
+            <button class="primary-btn" onclick="nextScreen(2)">Click Me!</button>
+        </div>
+    </section>
+
+    <!-- Screen 2: The Gifts -->
+    <section id="screen-2" class="screen">
+        <div class="content-wrapper">
+            <h1>Click to open your presents!</h1>
+            <div class="gifts-container">
+                <!-- 3 SVG Gift boxes -->
+                <div class="gift" onclick="openGift(this)">
+                    <svg viewBox="0 0 100 100" width="100" height="100">
+                        <rect x="25" y="40" width="50" height="50" rx="5" fill="#F08080"/>
+                        <rect x="20" y="30" width="60" height="15" rx="3" fill="#ff9b9b"/>
+                        <rect x="45" y="30" width="10" height="60" fill="#FFC0CB"/>
+                        <path d="M 50 30 C 35 15, 20 30, 45 30 Z" fill="#FFC0CB"/>
+                        <path d="M 50 30 C 65 15, 80 30, 55 30 Z" fill="#FFC0CB"/>
+                    </svg>
+                </div>
+                <div class="gift" onclick="openGift(this)">
+                    <svg viewBox="0 0 100 100" width="100" height="100">
+                        <rect x="25" y="40" width="50" height="50" rx="5" fill="#F08080"/>
+                        <rect x="20" y="30" width="60" height="15" rx="3" fill="#ff9b9b"/>
+                        <rect x="45" y="30" width="10" height="60" fill="#FFFFFF"/>
+                        <path d="M 50 30 C 35 15, 20 30, 45 30 Z" fill="#FFFFFF"/>
+                        <path d="M 50 30 C 65 15, 80 30, 55 30 Z" fill="#FFFFFF"/>
+                    </svg>
+                </div>
+                <div class="gift" onclick="openGift(this)">
+                    <svg viewBox="0 0 100 100" width="100" height="100">
+                        <rect x="25" y="40" width="50" height="50" rx="5" fill="#FFFFFF"/>
+                        <rect x="20" y="30" width="60" height="15" rx="3" fill="#f0f0f0"/>
+                        <rect x="45" y="30" width="10" height="60" fill="#F08080"/>
+                        <path d="M 50 30 C 35 15, 20 30, 45 30 Z" fill="#F08080"/>
+                        <path d="M 50 30 C 65 15, 80 30, 55 30 Z" fill="#F08080"/>
+                    </svg>
+                </div>
+            </div>
+            <button class="primary-btn hidden" id="to-cake" onclick="nextScreen(3)">Next</button>
+        </div>
+    </section>
+
+    <!-- Screen 3: The Cake -->
+    <section id="screen-3" class="screen">
+        <div class="content-wrapper">
+            <div class="cake-container">
+                <!-- Floating bubbles -->
+                <div class="bubble b1" style="font-family: 'Itim', cursive;">You're the best! 💖</div>
+                <div class="bubble b2" style="font-family: 'Itim', cursive;">Love you so much! ✨</div>
+                <div class="bubble b3" style="font-family: 'Itim', cursive;">Stay awesome! 🥰</div>
+                
+                <!-- Doodle Cake SVG -->
+                <svg viewBox="0 0 200 200" width="200" height="200" class="cake">
+                    <!-- Plate -->
+                    <ellipse cx="100" cy="170" rx="80" ry="20" fill="#FFFFFF" stroke="#F08080" stroke-width="4"/>
+                    <!-- Bottom Tier -->
+                    <rect x="50" y="110" width="100" height="50" rx="10" fill="#FFC0CB" stroke="#F08080" stroke-width="4"/>
+                    <!-- Top Tier -->
+                    <rect x="70" y="70" width="60" height="40" rx="5" fill="#FFFFFF" stroke="#F08080" stroke-width="4"/>
+                    <!-- Drip effect -->
+                    <path d="M 70 70 Q 75 90 80 70 Q 85 95 90 70 Q 95 85 100 70 Q 105 100 110 70 Q 115 85 120 70 Q 125 90 130 70" fill="#FFC0CB" stroke="#F08080" stroke-width="2"/>
+                    <!-- Candles -->
+                    <rect x="85" y="30" width="8" height="40" fill="#FFFFFF" stroke="#F08080" stroke-width="2"/>
+                    <rect x="107" y="30" width="8" height="40" fill="#FFFFFF" stroke="#F08080" stroke-width="2"/>
+                    <!-- Flames -->
+                    <path d="M 89 28 Q 85 15 89 5 Q 93 15 89 28" fill="#F08080"/>
+                    <path d="M 111 28 Q 107 15 111 5 Q 115 15 111 28" fill="#F08080"/>
+                </svg>
+            </div>
+            <button class="primary-btn" onclick="nextScreen(4)">Read My Letter</button>
+        </div>
+    </section>
+
+    <!-- Screen 4: The Letter -->
+    <section id="screen-4" class="screen">
+        <div class="content-wrapper">
+            <h1>Words from my Heart</h1>
+            <div class="letter-container">
+                <p>Dear Ashiqa,</p>
+                <p>Happy Birthday! I hope you have the most amazing day ever.</p>
+                <p>You mean the world to me and I'm so grateful to have you as my sister. Keep being your awesome, cute, and wonderful self.</p>
+                <p>May all your wishes come true today and always. Let's make lots of great memories this year!</p>
+                <p>Love always,</p>
+                <p>Mohammed</p>
+            </div>
+            <button class="primary-btn" onclick="nextScreen(5)">One more thing...</button>
+        </div>
+    </section>
+
+    <!-- Screen 5: The Music -->
+    <section id="screen-5" class="screen">
+        <div class="content-wrapper">
+            <h1>A little song for you!</h1>
+            
+            <div class="spotify-container">
+                <!-- Embedded Spotify or YouTube placeholder -->
+                <iframe style="border-radius:12px" src="https://www.youtube.com/embed/e4H8cPs7P6c" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+            </div>
+
+            <div class="qr-container" style="cursor: pointer;" onclick="showSurprise()">
+                <p style="font-family: 'Itim', cursive;">Click or scan for a surprise!</p>
+                <!-- QR Code SVG Placeholder -->
+                <svg viewBox="0 0 100 100" width="150" height="150">
+                    <rect width="100" height="100" fill="#FFFFFF" rx="10"/>
+                    <!-- QR frame -->
+                    <rect x="10" y="10" width="20" height="20" fill="none" stroke="#F08080" stroke-width="4"/>
+                    <rect x="15" y="15" width="10" height="10" fill="#F08080"/>
+                    <rect x="70" y="10" width="20" height="20" fill="none" stroke="#F08080" stroke-width="4"/>
+                    <rect x="75" y="15" width="10" height="10" fill="#F08080"/>
+                    <rect x="10" y="70" width="20" height="20" fill="none" stroke="#F08080" stroke-width="4"/>
+                    <rect x="15" y="75" width="10" height="10" fill="#F08080"/>
+                    <!-- QR random dots -->
+                    <rect x="40" y="10" width="10" height="10" fill="#F08080"/>
+                    <rect x="55" y="20" width="10" height="10" fill="#F08080"/>
+                    <rect x="80" y="40" width="10" height="10" fill="#F08080"/>
+                    <rect x="10" y="40" width="10" height="10" fill="#F08080"/>
+                    <rect x="40" y="40" width="20" height="20" fill="#F08080"/>
+                    <rect x="25" y="55" width="10" height="10" fill="#F08080"/>
+                    <rect x="40" y="70" width="10" height="10" fill="#F08080"/>
+                    <rect x="60" y="60" width="30" height="10" fill="#F08080"/>
+                    <rect x="80" y="80" width="10" height="10" fill="#F08080"/>
+                    <rect x="60" y="80" width="10" height="10" fill="#F08080"/>
+                </svg>
+            </div>
+
+            <button class="primary-btn" onclick="nextScreen(1)">Click to Restart</button>
+        </div>
+    </section>
+
+    <!-- Confetti container -->
+    <div id="confetti-container"></div>
+
+    <!-- Image Modal for the Surprise -->
+    <div id="surprise-modal" class="modal">
+        <span class="close-modal" onclick="closeSurprise()">&times;</span>
+        <img class="modal-content" id="surprise-img" src="IMG-20200730-WA0034.jpg" alt="A lovely surprise">
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
